@@ -24,7 +24,7 @@ start = "Aug 2024"
 # don't provide end date if you are currently working there. It will be replaced by "Present"
 # end = "Dec 2020"
 # give some points about what was your responsibilities at the company.
-responsibilities = ["アジャイル"]
+responsibilities = ["iOSアプリ開発支援", "アジャイル開発支援"]
 
 [[experiences]]
 [experiences.company]
