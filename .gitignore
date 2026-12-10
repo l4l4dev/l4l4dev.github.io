@@ -53,3 +53,4 @@ Temporary Items
 
 ### Node ###
 /node_modules/
+/packages/hugoautogen/node_modules/
